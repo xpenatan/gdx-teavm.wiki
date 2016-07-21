@@ -1,4 +1,5 @@
 ## Eclipse - Hard (Import and launch)
+* Must have Dragome Backend source project set in eclipse.
 * Must have Libgdx source project set in eclipse.
 * Must have DragomeSDK source project set in eclipse.
   * DragomeSDK requires some dependecies, download them at [release](https://github.com/xpenatan/gdx-dragome-backend/releases) or [here](https://github.com/xpenatan/gdx-dragome-backend/releases/download/LIB/DragomeSDK.Dependencies.zip). It contains the libs and the project settings (put in dragome source folder and import).
