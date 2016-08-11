@@ -22,12 +22,12 @@ To try dragome backend you will need to follow the steps below. It current requi
   * Go to "backends\gdx-backend-dragome" and build it with mvn clean install.
   * Go to "extensions\gdx-bullet\gdx-bullet-dragome" and build it with mvn clean install.
   * Go to "tests\gdx-tests-dragome".
-    * build it with mvn clean install. Release files will be in target folder.
+    * Build it with mvn clean install. Release files will be in target folder.
     * Or run it with mvn jetty:run, open your browser and type http://localhost:8080/index.html
 
 [1] It wont require if maven central is updated with the last changes.
 
-You can change demos by adding "?BulletTest", "?Gear", "?AnimationTest" and so on (Check the demos link).  
+You can change demos by adding "?BulletTest", "?Gears", "?AnimationTest" and so on (Check the demos link).  
 
 ## Working with Release/Nightlies
 -- TODO
