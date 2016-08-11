@@ -1,4 +1,5 @@
-To try dragome backend you will need to follow the steps below. It current requires projects sources but gradle setup is on the way.  
+To try dragome backend you will need to follow the steps below. It current requires projects sources but gradle setup is on the way.
+
 
 ## Working with Sources
 ### Eclipse - (Import and launch)
@@ -27,7 +28,10 @@ To try dragome backend you will need to follow the steps below. It current requi
 
 [1] It wont require if maven central is updated with the last changes.
 
-You can change demos by adding "?BulletTest", "?Gears", "?AnimationTest" and so on (Check the demos link).  
+You can change demos by adding "?BulletTest", "?Gears", "?AnimationTest" and so on (Check the demos link). 
+
+### Note
+To run the test demos you will to [download](https://github.com/xpenatan/gdx-dragome-backend/releases) SoundManager2 and gdxBullet javascript files and put them in webapp folder (next to index.html).
 
 ## Working with Release/Nightlies
 -- TODO
