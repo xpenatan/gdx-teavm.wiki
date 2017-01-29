@@ -6,7 +6,7 @@ To build bullet to javascript you will need to download the [precompiled emscrip
 
 Add "emsdk-1.37.1-portable-64bit" folder and "emsdk-1.37.1-portable-64bit\python\2.7.5.3_64bit"  to Environment Variables -> Path
 
-Execute this commands to activate the tools (It should show "Installed")
+Execute the commands below to activate the tools (It should show "Installed")
 
 ```
 emsdk activate emscripten-tag-1.37.1-64bit
