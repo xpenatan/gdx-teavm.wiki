@@ -2,7 +2,7 @@ Compiling Bullet C++ to JavaScript
 
 -- Windows 64 bit
 
-To build bullet to javascript you will need to download the precompiled emscripten I made (Xpe) "emsdk-1.37.1-portable-64bit" or compile the last version your self. ("1.35.0" is buggy and does not work)
+To build bullet to javascript you will need to download the [precompiled emscripten](https://github.com/xpenatan/gdx-dragome-backend/releases/download/LIB/DragomeSDK.Dependencies.zip) I made (Xpe) "emsdk-1.37.1-portable-64bit" or compile the last version your self. ("1.35.0" is buggy and does not work)
 
 Add "emsdk-1.37.1-portable-64bit" folder and "emsdk-1.37.1-portable-64bit\python\2.7.5.3_64bit"  to Environment Variables -> Path
 
