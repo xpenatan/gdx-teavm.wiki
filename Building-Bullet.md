@@ -25,3 +25,4 @@ You will need apache ant. Later (if you would like to help) add gradle/java to g
 In "dragome-Backend\extensions\gdx-bullet\gdx-bullet-build\jni\emscripten" you execute 
 "ant -buildfile build-js.xml" and "bullet.js" will be generated to "dragome-Backend\extensions\gdx-bullet\gdx-bullet-build\natives"
 
+gdxBullet.js at [release](https://github.com/xpenatan/gdx-dragome-backend/releases) will be updated as soon as new changes are made.
