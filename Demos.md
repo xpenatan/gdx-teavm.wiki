@@ -5,6 +5,6 @@ Current demos:
 * [BulletTestCollection](http://xpenatan.github.io/gdx-dragome-backend/index.html?BulletCollection)
 * [UITest](http://xpenatan.github.io/gdx-dragome-backend/index.html?UITest)
 * [Quantum](https://xpenatan.github.io/gdx-quantum/)
-* [shader-toy](https://xpenatan.github.io/gdx-shadertoy/) - [Github](https://github.com/xpenatan/gdx-shadertoy)
+* [Shader-toy](https://xpenatan.github.io/gdx-shadertoy/) - [Github](https://github.com/xpenatan/gdx-shadertoy)
 
 More demos may be added later.
