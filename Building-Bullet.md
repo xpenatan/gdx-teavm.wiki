@@ -3,6 +3,7 @@ Compiling Bullet C++ to JavaScript
 -- Windows 64 bit
 
 To build bullet to javascript you will need to download the [precompiled emscripten](https://github.com/xpenatan/gdx-dragome-backend/releases/download/LIB/emsdk-1.37.1-portable-64bit.7z) I made (Xpe) "emsdk-1.37.1-portable-64bit" or compile the last version your self. ("1.35.0" is buggy and does not work)
+- Note: For some unknown reason the precompiled version is not working in systems that does not have visual studio =(
 
 Put it in "C:\" so it becomes "C:\emsdk-1.37.1-portable-64bit". If you put it somewhere else you may need to edit "build-js.xml" file.
 
