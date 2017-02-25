@@ -48,3 +48,8 @@ shadertoy project command:
 gradlew :dragome:jettyRun
 ```
 
+Use the command below to force to download a newer dragome backend snapshot. 
+```Gradle
+gradlew :dragome:jettyRun --refresh-dependencies
+```
+
