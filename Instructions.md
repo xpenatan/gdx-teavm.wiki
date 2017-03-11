@@ -16,7 +16,7 @@ To try dragome backend you will need to follow the steps below. It current requi
 
 [1] Release and Nightlies jars will be available soon.
 
-### Maven 
+### Maven (dragome backend pom is not updated often)
 * Download DragomeSDK master branch [1].
   * Find the root pom.xml and build it with mvn clean install.
 * Download Dragome Backend.
@@ -34,19 +34,21 @@ You can change demos by adding "?BulletTest", "?Gears", "?AnimationTest" and so 
 To run the test demos you will to [download](https://github.com/xpenatan/gdx-dragome-backend/releases) SoundManager2 and gdxBullet javascript files and put them in webapp folder (next to index.html).
 
 ## Working with Release/Nightlies
-See [gdx-shadertoy fork](https://github.com/xpenatan/gdx-shadertoy) which use Gradle and includes everything in one jar (fatjar) except bullet.
+See front page or [gdx-shadertoy fork](https://github.com/xpenatan/gdx-shadertoy) which use Gradle and includes everything in one jar (fatjar) except bullet.
 
-Repo:
-```Gradle
-repositories {
-        maven { url "https://github.com/xpenatan/mvn-repo/raw/master/snapshots" }
-}
-```
 
-shadertoy project command:
+Use
 ```Gradle
-gradlew :dragome:jettyRun
+	compile "com.github.xpenatan:gdx-backend-dragome:1.0.0-ALL-SNAPSHOT"
 ```
+For all in one jar (fatjar)
+
+```Gradle
+	compile "com.github.xpenatan:gdx-backend-dragome:1.0.0-SNAPSHOT"
+```
+For just Dragome-Backend
+
+--
 
 Use the command below to force to download a newer dragome backend snapshot. 
 ```Gradle
