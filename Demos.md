@@ -7,5 +7,7 @@ Current demos:
 * [UITest](http://xpenatan.github.io/gdx-dragome-backend/index.html?UITest)
 * [Quantum](https://xpenatan.github.io/gdx-quantum/)
 * [Shader-toy](https://xpenatan.github.io/gdx-shadertoy/) - [Github](https://github.com/xpenatan/gdx-shadertoy)
+* [Pax-Britannica](https://xpenatan.github.io/libgdx-demo-pax-britannica/) - [Github](https://github.com/xpenatan/libgdx-demo-pax-britannica)
+
 
 More demos may be added later.
