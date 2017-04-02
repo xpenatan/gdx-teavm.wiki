@@ -39,12 +39,12 @@ See front page or [gdx-shadertoy fork](https://github.com/xpenatan/gdx-shadertoy
 
 Use
 ```Gradle
-	compile "com.github.xpenatan:gdx-backend-dragome:1.0.0-ALL-SNAPSHOT"
+	compile "com.github.xpenatan:gdx-backend-dragome:1.0.0-SNAPSHOT"
 ```
 For all in one jar (fatjar)
 
 ```Gradle
-	compile "com.github.xpenatan:gdx-backend-dragome:1.0.0-SNAPSHOT"
+	compile "com.github.xpenatan:gdx-backend-dragome:1.0.0-ALL-SNAPSHOT"
 ```
 For just Dragome-Backend
 
