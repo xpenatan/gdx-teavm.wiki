@@ -46,9 +46,11 @@ For all in one jar (fatjar)
 ```Gradle
 	compile "com.github.xpenatan:gdx-backend-dragome:1.0.0-ALL-SNAPSHOT"
 ```
-For just Dragome-Backend
+Compiling dragome backend Jar & FatJar to local maven repo
 
---
+```Gradle
+	gradle clean uploadArchives -P local
+```
 
 Use the command below to force to download a newer dragome backend snapshot. 
 ```Gradle
