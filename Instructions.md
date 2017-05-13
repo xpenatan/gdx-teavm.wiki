@@ -37,23 +37,31 @@ To run the test demos you will to [download](https://github.com/xpenatan/gdx-dra
 See front page or [gdx-shadertoy fork](https://github.com/xpenatan/gdx-shadertoy) which use Gradle and includes everything in one jar (fatjar) except bullet.
 
 
-Use
+Use:
 ```Gradle
 	compile "com.github.xpenatan:gdx-backend-dragome:1.0.0-SNAPSHOT"
 ```
-For all in one jar (fatjar)
+Its only the backend. 
 
+Or use:
 ```Gradle
 	compile "com.github.xpenatan:gdx-backend-dragome:1.0.0-ALL-SNAPSHOT"
 ```
-Compiling dragome backend Jar & FatJar to local maven repo
+For all in one jar (Includes the core backend and DragomeSDK)
 
+Compiling dragome backend Jar & FatJar to local maven repo:
 ```Gradle
 	gradle clean uploadArchives -P local
 ```
 
+Compiling dragome backend Jar & FatJar to a custom directory:
+```Gradle
+	gradle clean uploadArchives -P local -P localPath=C:TEST
+```
+
+
 Use the command below to force to download a newer dragome backend snapshot. 
 ```Gradle
-gradlew :dragome:jettyRun --refresh-dependencies
+	gradlew :dragome:jettyRun --refresh-dependencies
 ```
 
