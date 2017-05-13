@@ -34,8 +34,7 @@ You can change demos by adding "?BulletTest", "?Gears", "?AnimationTest" and so 
 To run the test demos you will to [download](https://github.com/xpenatan/gdx-dragome-backend/releases) SoundManager2 and gdxBullet javascript files and put them in webapp folder (next to index.html).
 
 ## Working with Release/Nightlies
-See front page or [gdx-shadertoy fork](https://github.com/xpenatan/gdx-shadertoy) which use Gradle and includes everything in one jar (fatjar) except bullet.
-
+See front page or [gdx-shadertoy fork](https://github.com/xpenatan/gdx-shadertoy) which shows how to set up Gradle. Gradle for bullet/TrueType is not yet available.
 
 Use:
 ```Gradle
